@@ -1,7 +1,5 @@
 # BodyDebug · 今天，身体哪里报错了？
 
-**铁锣鼓队**　小嘞、BINGCHENG　｜　赛道二 AI + 生活
-
 BodyDebug 是一款面向所有人群的 AI 辅助自我健康管理工具，聚焦生活中高频、轻微、反复出现的肌肉骨骼不适，以智能的方式推荐简单易上手的运动方案。它就像调试程序一样，帮助使用者定位身体 Bug、尝试修复、复测反馈、持续复盘。
 
 **[打开免登录体验版](https://bodydebug-try.netlify.app/)** · [图文指南](guide.pdf) · [项目海报](poster.png) · [手机扫码](qr.png)
@@ -17,9 +15,9 @@ BodyDebug 是一款面向所有人群的 AI 辅助自我健康管理工具，聚
 
 一天的复测回答“这次感觉如何”。跨天的复盘回答“哪几次有相似的经历”。示例中的 4 条肩部记录分布在 3 天，其中 3 条提到久坐伏案。这是一条值得回看的线索，无法据此推断原因。
 
-## 可运行的代码与参赛材料
+## 可运行的代码与项目文档
 
-[下载代码与示例](https://github.com/LilyZheng029/BodyDebug/archive/refs/heads/main.zip) · [300 字简介](introduction.txt) · [AI 技术说明](ai-design.pdf) · [新增成果](innovations.pdf)
+[下载代码与示例](https://github.com/LilyZheng029/BodyDebug/archive/refs/heads/main.zip) · [产品简介](introduction.txt) · [AI 技术说明](ai-design.pdf) · [产品创新点](innovations.pdf)
 
 下载 ZIP 并解压，双击 [demo.html](demo.html) 即可离线体验，无需安装依赖、注册账号或配置模型密钥。GitHub 文件页显示的是源代码。
 

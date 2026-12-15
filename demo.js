@@ -1,3 +1,4 @@
+// 离线演示入口，配合 demo.html 使用
 const el = id => document.getElementById(id)
 const {labels, summarize} = BodyReview
 const now = Date.now()

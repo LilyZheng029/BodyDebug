@@ -1,3 +1,4 @@
+// 运行方式：node --test review.test.cjs
 const {test} = require('node:test')
 const assert = require('node:assert/strict')
 const {selectCards,summarize} = require('./review.js')

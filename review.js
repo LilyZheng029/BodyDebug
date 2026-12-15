@@ -1,3 +1,4 @@
+// 复盘与候选校验示例，测试见 review.test.cjs
 /* Independent, offline examples of the public interface contracts. */
 (function (root) {
   const labels = {
