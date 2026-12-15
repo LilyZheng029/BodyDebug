@@ -2,7 +2,7 @@
 
 BodyDebug 是一款面向所有人群的 AI 辅助自我健康管理工具，聚焦生活中高频、轻微、反复出现的肌肉骨骼不适，以智能的方式推荐简单易上手的运动方案。它就像调试程序一样，帮助使用者定位身体 Bug、尝试修复、复测反馈、持续复盘。
 
-**[打开免登录体验版](https://bodydebug-try.netlify.app/)** · [图文指南](guide.pdf) · [项目海报](poster.png) · [手机扫码](qr.png)
+**[打开免登录体验版](https://bodydebug-try.netlify.app/)** · [使用指南](guide.md)
 
 > 体验版含虚构记录。请使用示例描述，避免提交真实健康信息。在线分析会经过第三方服务。产品尚未经过临床验证，不能替代医疗评估。
 
@@ -10,14 +10,13 @@ BodyDebug 是一款面向所有人群的 AI 辅助自我健康管理工具，聚
 
 | ① 下午五点，右肩发紧 | ② 在家，手边有两瓶水 | ③ 几天后，同一处又紧了 |
 | --- | --- | --- |
-| ![在三维人体上点选肩部并描述感受](locate.jpg) | ![居家反向飞鸟的动画、动作步骤与注意事项](action.jpg) | ![肩部记录次数、常见情景、趋势与动作评价](review.jpg) |
 | 选中肩部，用自己的话描述持续时间和活动影响。 | 核对摘要，按手边器材选择动作。只标记实际做过的动作。 | 从记录页找到那一天，点第二步回看动作，再看近几次是否都提到久坐。 |
 
 一天的复测回答“这次感觉如何”。跨天的复盘回答“哪几次有相似的经历”。示例中的 4 条肩部记录分布在 3 天，其中 3 条提到久坐伏案。这是一条值得回看的线索，无法据此推断原因。
 
 ## 可运行的代码与项目文档
 
-[下载代码与示例](https://github.com/LilyZheng029/BodyDebug/archive/refs/heads/main.zip) · [产品简介](introduction.txt) · [AI 技术说明](ai-design.pdf) · [产品创新点](innovations.pdf)
+[下载代码与示例](https://github.com/LilyZheng029/BodyDebug/archive/refs/heads/main.zip) · [产品简介](introduction.txt) · [AI 技术说明](ai-design.md) · [产品创新点](innovations.md)
 
 下载 ZIP 并解压，双击 [demo.html](demo.html) 即可离线体验，无需安装依赖、注册账号或配置模型密钥。GitHub 文件页显示的是源代码。
 
