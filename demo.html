@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BodyDebug · 离线交互示例</title>
+<style>
+*{box-sizing:border-box}body{background:#eef4ef;color:#143c34;margin:0;font:16px/1.5 system-ui}
+main{margin:auto;max-width:470px;background:#fffef9;padding:18px 20px 26px;min-height:100dvh}
+header,nav{display:flex;align-items:center;justify-content:space-between}
+header b{font-size:22px;letter-spacing:-1px}small{color:#526c64}
+h1{font-size:25px;margin:20px 0 6px}button{font:inherit;font-size:15px;border:0;border-radius:22px;background:#e9f1ea;padding:10px 16px;color:#174c3e;cursor:pointer}
+button[aria-pressed=true]{background:#105c46;color:white}
+figure{background:radial-gradient(#d4eee1,transparent 70%);display:flex;justify-content:center;margin:0}
+canvas{width:65%;height:clamp(280px,44dvh,460px);touch-action:none}
+nav{justify-content:center;gap:7px;margin:10px auto}
+#regions{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+output{display:block;text-align:center;padding:10px 0;min-height:46px;color:#125840}
+[hidden]{display:none}
+</style>
+<main><header><b>BodyDebug</b><small>离线演示 · 虚构数据</small></header>
+<h1>今天，身体哪里报错了？</h1><small>左右滑动旋转，点选人体或下方部位</small>
+<nav id="modes"><button aria-pressed="true">定位 Bug</button><button aria-pressed="false">身体复盘</button></nav>
+<figure><canvas id="picker" aria-label="三维部位选择"></canvas><canvas id="heat" hidden aria-label="部位记录频次"></canvas></figure>
+<nav id="views"><button data-view="front">正面</button><button data-view="back">背面</button></nav>
+<nav id="periods" hidden><button>当天</button><button aria-pressed="true">近 7 天</button><button>近 30 天</button></nav>
+<div id="regions"></div><output aria-live="polite"></output><small>仅演示选区与记录频次。颜色深浅表示记录次数，不代表风险程度。</small></main>
+<script src="body3d.js"></script><script src="review.js"></script><script src="demo.js"></script></html>
